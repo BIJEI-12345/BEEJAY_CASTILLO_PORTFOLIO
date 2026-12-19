@@ -269,7 +269,7 @@ p { margin: 0 0 1rem; }
   color: var(--text);
   transition: border-color var(--ease), transform var(--ease), background var(--ease);
 }
-.contact-links a:hover { border-color: var(--primary); transform: translateY(-2px); }
+.contact-links a:hover, .contact-static:hover { border-color: var(--primary); transform: translateY(-2px); }
 .contact-links a > span:last-child, .contact-static > span:last-child { display: grid; gap: 0.2rem; min-width: 0; }
 .contact-links strong { font-size: clamp(1.05rem, 1.3vw, 1.25rem); }
 .contact-links small { overflow-wrap: anywhere; color: var(--text); font-size: clamp(0.95rem, 1.1vw, 1.08rem); }

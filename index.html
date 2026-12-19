@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beejay-Castillo-Portfolio</title>
+  <meta name="description" content="Beejay Castillo portfolio: web systems, AI-powered applications, and software development projects.">
+  <meta name="theme-color" content="#0a0f1c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Boilerplate (do not edit): applies saved theme + enables scroll animations without a flash -->
+  <script>
+    document.documentElement.classList.add("js");
+    try { document.documentElement.dataset.theme = localStorage.getItem("theme") === "light" ? "light" : "dark"; }
+    catch (e) { document.documentElement.dataset.theme = "dark"; }
+  </script>
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#home">Beejay Castillo</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <!-- <li><a href="#certifications">Certifications</a></li> -->
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark mode">🌙</button></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content container hero-grid">
+      <div class="hero-main">
+        <span class="eyebrow">Computer Science Graduate · Open to work</span>
+        <h1>Hi, I'm Beejay Castillo</h1>
+        <p class="subtitle">
+          I build web-based systems and practical software that solves real problems.
+          I focus on clean user experience, organized code, and reliable performance.
+        </p>
+        <div class="hero-meta">
+          <p><strong>Based in:</strong> Norzagaray, Bulacan, Philippines</p>
+          <p><strong>Focus:</strong> Web Systems, Internal Tools, and AI-Integrated Solutions</p>
+          <p><strong>Open to:</strong> Junior Developer and Quality Assurance</p>
+        </div>
+        <div class="hero-buttons">
+          <a class="button primary" href="#projects">View Projects</a>
+          <!-- Resume path is set once, in the Resume section below; this button follows it automatically -->
+          <a class="button ghost" href="resume.pdf" download data-resume-link>Download Resume</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <aside class="hero-image-card reveal">
+        <button type="button" class="hero-image-btn" id="homeImageBtn" aria-label="View profile photo" data-title="Beejay Castillo - Profile" data-gallery="images/prof.jpg">
+          <img src="images/Personal_img/pfp.jfif" alt="Beejay Castillo profile photo" width="400" height="500" loading="lazy">
+        </button>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <div class="container">
+        <article class="about-panel about-combined reveal">
+          <div class="about-main">
+            <div class="section-header">
+              <h2>About Me</h2>
+            </div>
+            <p class="about-lead">Turning ideas into useful software products.</p>
+            <p>
+              I am a Computer Science graduate who enjoys turning ideas into useful software products.
+              I have built web systems, AI-powered applications, and software systems with measurable efficiency improvements.
+            </p>
+            <p>
+              My long-term goal is to become a full stack developer who can design, build, and deploy reliable software end-to-end.
+            </p>
+          </div>
+
+          <aside class="profile-card">
+            <h3>Education &amp; Credentials</h3>
+            <p class="profile-label">Educational milestone</p>
+            <div class="profile-item degree-item">
+              <span class="profile-icon" aria-hidden="true">♧</span>
+              <div>
+                <strong>Bachelor of Science in Computer Science</strong>
+              </div>
+            </div>
+            <p class="profile-label highlights-label">Highlights</p>
+            <div class="profile-item">
+              <span class="profile-icon" aria-hidden="true">⌘</span>
+              <span>Built web, AI, and software projects</span>
+            </div>
+            <div class="profile-item">
+              <span class="profile-icon" aria-hidden="true">☀</span>
+              <span>Continuous learner in modern development tools and workflows</span>
+            </div>
+            <div class="profile-item">
+              <span class="profile-icon" aria-hidden="true">◈</span>
+              <span>Aspiring Full-Stack Developer</span>
+            </div>
+          </aside>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <h2>OJT / Internship</h2>
+        </div>
+        <div class="experience-card reveal">
+          <h3>OJT Intern - Software Developer (Research and Development)</h3>
+          <p class="experience-meta">Northeast Business Solutions • January - April 2026</p>
+          <ul>
+            <li>Added and created new modules for the company's internal systems based on Research and Development requirements.</li>
+            <li>Enhanced existing modules and workflows to improve process efficiency and daily operations.</li>
+            <li>Performed testing and debugging to ensure newly developed features were stable before deployment.</li>
+            <li>Collaborated with the team to translate software requirements into functional system modules.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2>Technical Stack</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3><span class="skill-category-icon" aria-hidden="true">&lt;/&gt;</span>Frontend</h3>
+            <ul class="skill-list">
+              <li><i class="devicon-html5-plain colored" aria-hidden="true"></i>HTML</li>
+              <li><i class="devicon-css3-plain colored" aria-hidden="true"></i>CSS</li>
+              <li><i class="devicon-javascript-plain colored" aria-hidden="true"></i>JavaScript</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3><span class="skill-category-icon" aria-hidden="true">{ }</span>Backend</h3>
+            <ul class="skill-list">
+              <li><i class="devicon-php-plain colored" aria-hidden="true"></i>PHP</li>
+              <li><i class="devicon-python-plain colored" aria-hidden="true"></i>Python</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3><span class="skill-category-icon" aria-hidden="true">▤</span>Database</h3>
+            <ul class="skill-list">
+              <li><i class="devicon-mysql-original colored" aria-hidden="true"></i>MySQL</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3><span class="skill-category-icon" aria-hidden="true">⌘</span>Tools</h3>
+            <ul class="skill-list">
+              <li><i class="devicon-github-original colored" aria-hidden="true"></i>GitHub</li>
+              <li><i class="devicon-vscode-plain colored" aria-hidden="true"></i>Visual Studio Code</li>
+              <li><i class="devicon-mysql-original colored" aria-hidden="true"></i>MySQL Workbench</li>
+            </ul>
+          </article>
+          <!-- OPTIONAL: copy this block (remove the comment markers) to add a skill group, e.g. "Testing & QA".
+          <article class="skill-card reveal">
+            <h3>Testing &amp; QA</h3>
+            <ul class="skill-list">
+              <li>Your skill here</li>
+            </ul>
+          </article>
+          -->
+        </div>
+        <div class="personal-skills reveal">
+          <h3>Personal Skills</h3>
+          <ul class="skill-list">
+            <li><span aria-hidden="true">◎</span>Problem-Solving</li>
+            <li><span aria-hidden="true">◉</span>Active Listening</li>
+            <li><span aria-hidden="true">♧</span>Team Collaboration</li>
+            <li><span aria-hidden="true">↗</span>Adaptability</li>
+            <li><span aria-hidden="true">✓</span>Attention to Detail</li>
+            <li><span aria-hidden="true">∞</span>Continuous Learning</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Works</h2>
+        </div>
+
+        <!-- Filter buttons are created automatically from each project's data-category. Leave this empty. -->
+        <div class="filter-group" id="projectFilters" role="group" aria-label="Filter projects"></div>
+
+        <div class="projects-grid" id="projectGrid">
+
+          <!-- ==================== HOW TO ADD A NEW PROJECT ====================
+               1. Copy one full <article class="project-card"> ... </article> block below.
+               2. Paste it right BELOW the last project (before the closing </div> of this grid).
+               3. Edit the text and the attributes:
+                  - data-category : filter label, e.g. "Systems". Use the same spelling as other projects to
+                                    group them; a new spelling creates a new filter button automatically.
+                                    Several categories: "AI, Systems".
+                  - data-gallery  : screenshots for the viewer, separated by |   (works on any host)
+                                    e.g. data-gallery="images/MyApp/1.jpg|images/MyApp/2.jpg"
+                  - data-gallery-dir : optional folder shortcut; only works where folder listing is on
+                                    (serve.bat), NOT on GitHub Pages / Netlify / Vercel. Prefer data-gallery.
+                  - <img src>     : the thumbnail shown on the card
+                  - <li> tags     : one per tool/technology
+               Filtering, animations, counters, and the screenshot viewer work automatically. No JS/CSS edits.
+               ================================================================= -->
+
+          <article class="project-card reveal" data-category="Systems" data-gallery="images/Generika/GN1.jpg|images/Generika/GN2.jpg|images/Generika/GN3.jpg|images/Generika/GN4.jpg|images/Generika/GN5.jpg|images/Generika/GN6.jpg|images/Generika/GN7.jpg">
+            <div class="card-media">
+              <img src="images/Generika/GN1.jpg" alt="Generika Scheduling System screenshot" width="800" height="450" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Generika Scheduling System</h3>
+              <p class="card-desc">Desktop scheduling software built for computer-based operations, used to organize schedules and manage records efficiently.</p>
+              <ul class="tag-list">
+                <li>Windows Forms App</li>
+                <li>C#</li>
+                <li>MySQL</li>
+              </ul>
+              <p class="card-meta"><strong>Role:</strong> Programmer</p>
+              <div class="card-actions">
+                <button type="button" class="card-btn" data-gallery-open>View Images</button>
+                <!-- OPTIONAL links (remove comment markers): 
+                <a class="card-btn" href="https://github.com/your-username/your-repo" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="card-btn" href="https://your-live-demo.example" target="_blank" rel="noopener noreferrer">Live demo</a>
+                -->
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="AI" data-gallery="images/NutriSense/NS1.png|images/NutriSense/NS2.png|images/NutriSense/NS3.png|images/NutriSense/NS4.png">
+            <div class="card-media">
+              <img src="images/NutriSense/NS1.png" alt="NutriSense AI screenshot" width="800" height="450" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>NutriSense AI</h3>
+              <p class="card-desc">AI-powered app that identifies food from camera input and presents nutritional information in a simple, readable layout.</p>
+              <ul class="tag-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+              </ul>
+              <p class="card-meta"><strong>Role:</strong> Programmer</p>
+              <div class="card-actions">
+                <button type="button" class="card-btn" data-gallery-open>View Images</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="Quiz / Game" data-gallery="images/Bayani_Chronicles/BC1.jpg|images/Bayani_Chronicles/BC2.jpg|images/Bayani_Chronicles/BC3.jpg|images/Bayani_Chronicles/BC4.jpg|images/Bayani_Chronicles/BC5.jpg|images/Bayani_Chronicles/BC6.jpg|images/Bayani_Chronicles/BC7.jpg|images/Bayani_Chronicles/BC8.jpg">
+            <div class="card-media">
+              <img src="images/Bayani_Chronicles/BC1.jpg" alt="Bayani Chronicles Quiz Game screenshot" width="800" height="450" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Bayani Chronicles Quiz Game</h3>
+              <p class="card-desc">Educational quiz game themed around Filipino heroes and history, with scoring and engaging question flow.</p>
+              <ul class="tag-list">
+                <li>Python</li>
+                <li>MySQL</li>
+              </ul>
+              <p class="card-meta"><strong>Role:</strong> Programmer</p>
+              <div class="card-actions">
+                <button type="button" class="card-btn" data-gallery-open>View Images</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="Systems" data-gallery-picker>
+            <div class="card-media">
+              <img src="images/RICH/logo.png" alt="RICH project logo" width="800" height="450" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Resident Information and Concerns Handling (RICH)</h3>
+              <p class="card-desc">Web-based Information Management System with Mobile Citizen Concerns Reporting Application.</p>
+              <ul class="tag-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+              </ul>
+              <p class="card-meta"><strong>Role:</strong> Programmer</p>
+              <div class="card-actions">
+                <button type="button" class="card-btn" data-gallery-open>View Images</button>
+              </div>
+            </div>
+            <template data-gallery-options>
+              <button type="button" class="image-modal-choice" data-gallery-option data-title="RICH App" data-gallery="images/RICH/RICH_APP/RA1.jpg|images/RICH/RICH_APP/RA2.jpg|images/RICH/RICH_APP/RA3.jpg|images/RICH/RICH_APP/RA4.jpg|images/RICH/RICH_APP/RA5.jpg|images/RICH/RICH_APP/RA6.jpg|images/RICH/RICH_APP/RA7.jpeg|images/RICH/RICH_APP/RA8.jpg|images/RICH/RICH_APP/RA9.jpg|images/RICH/RICH_APP/RA10.jpg|images/RICH/RICH_APP/RA11.jpg|images/RICH/RICH_APP/RA12.jpg|images/RICH/RICH_APP/RA13.jpg|images/RICH/RICH_APP/RA14.jpg|images/RICH/RICH_APP/RA15.jpg|images/RICH/RICH_APP/RA16.jpeg|images/RICH/RICH_APP/RA17.jpg|images/RICH/RICH_APP/RA18.jpeg|images/RICH/RICH_APP/RA19.jpeg|images/RICH/RICH_APP/RA20.jpg|images/RICH/RICH_APP/RA21.jpeg">
+                <img src="images/RICH/RICH_APP/RA6.jpg" alt="RICH App preview - RA6">
+                <span>RICH APP</span>
+              </button>
+              <button type="button" class="image-modal-choice" data-gallery-option data-title="RICH Web" data-gallery="images/RICH/RICH_WEB/RW1.jpg|images/RICH/RICH_WEB/RW2.jpg|images/RICH/RICH_WEB/RW3.jpg|images/RICH/RICH_WEB/RW4.jpeg|images/RICH/RICH_WEB/RW5.jpeg|images/RICH/RICH_WEB/RW6.jpeg|images/RICH/RICH_WEB/RW7.jpg|images/RICH/RICH_WEB/RW8.jpeg|images/RICH/RICH_WEB/RW9.jpeg|images/RICH/RICH_WEB/RW10.jpeg|images/RICH/RICH_WEB/RW11.jpg|images/RICH/RICH_WEB/RW12.jpg|images/RICH/RICH_WEB/RW13.jpg|images/RICH/RICH_WEB/RW14.jpg|images/RICH/RICH_WEB/RW15.jpeg|images/RICH/RICH_WEB/RW16.jpeg">
+                <img src="images/RICH/RICH_WEB/RW3.jpg" alt="RICH Web preview - RW3">
+                <span>RICH WEB</span>
+              </button>
+            </template>
+          </article>
+
+          <!-- ==================== ADD NEW PROJECTS ABOVE THIS LINE ==================== -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Temporarily disabled: Certifications section.
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <h2>Certificates &amp; Training</h2>
+        </div>
+        <div class="cert-grid">
+
+          <article class="cert-card reveal" data-gallery="images/certifications/cert-1.jpg">
+            <div class="card-media">
+              <img src="images/certifications/cert-1.jpg" alt="Certificate preview 1" width="800" height="450" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Certificate Title 1</h3>
+              <p class="card-subtitle">Issuing organization · Month Year</p>
+              <p class="card-desc">Short description about this certification or training program.</p>
+              <div class="card-actions">
+                <button type="button" class="card-btn" data-gallery-open>View certificate</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card reveal" data-gallery="images/certifications/cert-2.jpg">
+            <div class="card-media">
+              <img src="images/certifications/cert-2.jpg" alt="Certificate preview 2" width="800" height="450" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Certificate Title 2</h3>
+              <p class="card-subtitle">Issuing organization · Month Year</p>
+              <p class="card-desc">Short description about this certification or training program.</p>
+              <div class="card-actions">
+                <button type="button" class="card-btn" data-gallery-open>View certificate</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card reveal" data-gallery="images/certifications/cert-3.jpg">
+            <div class="card-media">
+              <img src="images/certifications/cert-3.jpg" alt="Certificate preview 3" width="800" height="450" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Certificate Title 3</h3>
+              <p class="card-subtitle">Issuing organization · Month Year</p>
+              <p class="card-desc">Short description about this certification or training program.</p>
+              <div class="card-actions">
+                <button type="button" class="card-btn" data-gallery-open>View certificate</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+    -->
+
+    <section class="section section-alt" id="resume">
+      <div class="container resume-card reveal">
+        <div class="resume-layout">
+          <div class="resume-intro">
+            <div class="section-header">
+              <h2>Curriculum Vitae</h2>
+            </div>
+            <p>Download my latest resume as a PDF or preview it in your browser.</p>
+            <div class="resume-actions">
+              <a class="button primary" id="resumeDownload" href="files/BEEJAY_CASTILLO_RESUME.pdf" download>Download Resume</a>
+              <a class="button ghost" href="files/BEEJAY_CASTILLO_RESUME.pdf" target="_blank" rel="noopener noreferrer">View Resume</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-card reveal">
+        <div class="section-header">
+          <h2>Let's Build Something Great</h2>
+        </div>
+        <p>You can reach me for junior developer and QA roles, freelance projects, and collaborations.</p>
+        <div class="contact-links">
+          <a href="mailto:beejaycasillo29@gmail.com">
+            <span class="contact-icon" aria-hidden="true">✉</span>
+            <span><strong>Email</strong><small>beejaycasillo29@gmail</small></span>
+          </a>
+          <!--a href="https://www.linkedin.com/in/beejay-castillo-7a900341b/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">in</span>
+            <span><strong>LinkedIn</strong><small>Connect with me</small></span>
+          </a-->
+          <div class="contact-static">
+            <span class="contact-icon" aria-hidden="true">f</span>
+            <span><strong>Facebook</strong><small>Beejay Castillo</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span data-year>2026</span> Beejay Castillo.</p>
+  </footer>
+
+  <!-- Image viewer (shared by projects, certifications, and profile photo). Do not edit. -->
+  <div class="image-modal" id="imageModal" role="dialog" aria-modal="true" aria-labelledby="imageModalTitle" hidden>
+    <button type="button" class="image-modal-backdrop" id="imageModalBackdrop" aria-label="Close preview" tabindex="-1"></button>
+    <div class="image-modal-panel">
+      <button type="button" class="image-modal-close" id="imageModalClose" aria-label="Close">×</button>
+      <h3 class="image-modal-title" id="imageModalTitle"></h3>
+      <div class="image-modal-choices" id="imageModalChoices" role="group" aria-label="Choose a RICH gallery" hidden></div>
+      <div class="image-modal-frame" id="imageModalFrame">
+        <img id="imageModalImg" src="" alt="">
+      </div>
+      <div class="image-modal-controls" id="imageModalControls" hidden>
+        <button type="button" class="image-modal-back" id="imageModalBack" hidden>Back</button>
+        <button type="button" class="image-modal-arrow" id="imageModalPrev" aria-label="Previous image">‹</button>
+        <span class="image-modal-counter" id="imageModalCounter"></span>
+        <button type="button" class="image-modal-arrow" id="imageModalNext" aria-label="Next image">›</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
